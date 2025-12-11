@@ -50,7 +50,7 @@ const services = [
     description: 'Specialized finishing for detached structures, sheds, and exterior buildings.'
   },
 
-  // ------- Specialized -------
+  // ------- Specialized Finishing -------
   { 
     name: 'Restoration Project', 
     img: 'https://media.istockphoto.com/id/1461683093/photo/man-painting-wall-with-light-blue-dye-indoors-back-view.jpg?s=612x612&w=0&k=20&c=TDg87xVDJh-VA4zVClGlMnqpdqTh2QcZ--raihCv9XU=',
@@ -95,6 +95,38 @@ const services = [
     category: 'Allied Services',
     description: 'General construction support and coordination with contracting teams.'
   },
+
+  // ------- Newly Added Services -------
+  {
+    name: 'Empty Container (Manufacturing)',
+    img: 'https://img.freepik.com/free-psd/blue-cargo-container-transparent-background_35913-2614.jpg?semt=ais_hybrid&w=740&q=80',
+    category: 'Manufacturing & Automotive',
+    description: 'Production and fabrication of empty containers for commercial use.'
+  },
+  {
+    name: 'Body Building And Welding (4 Wheeler)',
+    img: 'https://t3.ftcdn.net/jpg/00/50/74/22/360_F_50742264_88VGbOT3Evw1zVLaExQUx8tOKs0qyxiw.jpg',
+    category: 'Manufacturing & Automotive',
+    description: 'Custom body fabrication and welding services for four-wheeler vehicles.'
+  },
+  {
+    name: 'Vehicle Container Manufacturing',
+    img: 'https://www.shutterstock.com/image-photo/semi-trailer-truck-driving-on-600nw-2300876247.jpg',
+    category: 'Manufacturing & Automotive',
+    description: 'Complete manufacturing solutions for vehicle-mounted cargo containers.'
+  },
+  {
+    name: 'Vehicle Rent',
+    img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQluaHNpZbsQ54448-cC3fyrZscdKJDa_IKqQ&s',
+    category: 'General Services',
+    description: 'Rental services for commercial and utility vehicles.'
+  },
+  {
+    name: 'Interior',
+    img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJ0-sliHHq4F_XV00jsdkaf5dSZUgxMAMkTw&s',
+    category: 'General Services',
+    description: 'Interior designing, renovation, and finishing services.'
+  }
 ];
 
 // -----------------------------------------
@@ -170,7 +202,7 @@ const ServicesPage = () => {
       {/* ------------------------------------------------ */}
       {Object.entries(groupedServices).map(([category, list]) => (
         
-        <section key={category} className="py-20 bg-gray-50">
+        <section key={category} className="py-10 bg-gray-50">
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             
             <motion.h2
@@ -186,7 +218,7 @@ const ServicesPage = () => {
             </motion.h2>
 
             <motion.div 
-              className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4"
+              className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4"
               variants={staggerContainer}
               initial="hidden"
               whileInView="visible"

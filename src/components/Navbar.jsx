@@ -28,7 +28,7 @@ const TopHeader = () => {
         <div className="flex items-center space-x-6">
           <div className="flex items-center transition duration-300 hover:text-yellow-400">
             <Phone className="mr-2 h-4 w-4" />
-            <a href="tel:+918144220142">+91 8144220142</a>
+            <a href="tel:+918144220142">+91 8917579722</a>
           </div>
           <div className="flex items-center transition duration-300 hover:text-yellow-400">
             <Mail className="mr-2 h-4 w-4" />

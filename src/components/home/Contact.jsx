@@ -201,14 +201,26 @@ const ContactUsSection = () => {
               <div className="ml-4">
                 <p className="text-xl font-semibold text-gray-900">Call Us</p>
                 <a
+                  href="tel:+918917579722"
+                  className="text-lg text-gray-600 hover:text-red-600 transition"
+                >
+                  +91 8917579722
+                </a>
+                {/* <p className="text-sm text-gray-500">Mon - Sat, 9am - 6pm IST</p> */}
+              </div>
+            </div>
+            {/* <div className="flex items-start">
+              <Phone className="h-8 w-8 text-purple-600 flex-shrink-0 mt-1" />
+              <div className="ml-4">
+                <p className="text-xl font-semibold text-gray-900">Call Us</p>
+                <a
                   href="tel:+918144220142"
                   className="text-lg text-gray-600 hover:text-red-600 transition"
                 >
                   +91 8144220142
                 </a>
-                {/* <p className="text-sm text-gray-500">Mon - Sat, 9am - 6pm IST</p> */}
               </div>
-            </div>
+            </div> */}
             <div className="flex items-start">
               <FaWhatsapp className="h-7 w-7 text-purple-600 flex-shrink-0 mt-1" />
               <div className="ml-4">
